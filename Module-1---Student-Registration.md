@@ -7,17 +7,19 @@
 5. Restore >>> INTO THIS COURSE!!!
 6. Edit SEMUA “TURN EDITTING ON”
 7. Edit YANG UTAMA pada CERTIFICATE!!! - UBAH DESIGN OPTION!!
-> DESIGN OPTION:
-Delete yang lama
-Edit template
-Jadikan PDF
-Ilovepdf
-Convert ke gambor
-Jadikan Gambor
-Masukkan Gambor yang baru Tadi
-Save and display then test it out
-Penyerahn document (gambor tangan), boleh edit as required/ need
-Edit cantikkan
-Announcment
+
+====
+1. DESIGN OPTION:
+2. Delete yang lama
+3. Edit template
+4. Jadikan PDF
+5. Ilovepdf
+6. Convert ke gambor
+7. Jadikan Gambor
+8. Masukkan Gambor yang baru Tadi
+9. Save and display then test it out
+10. Penyerahn document (gambor tangan), boleh edit as required/ need
+11. Edit cantikkan
+12. Announcement
 
 IBES@
