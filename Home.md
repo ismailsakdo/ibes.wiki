@@ -1,1 +1,1 @@
-Welcome to the ibes wiki!
+Welcome to IBES. 
